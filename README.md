@@ -1,2 +1,40 @@
-# Expense-Splitter
-An efficient expense sharing system that tracks group expenses and simplifies debt settlements, reducing transactions and making it perfect for trips, roommates and group events.
+
+
+
+
+#  Expense Splitter with Debt Simplification
+A smart expense splitter that tracks shared costs and simplifies debts among group members. It minimizes transactions using debt simplification algorithms, making it ideal for trips, roommates, or group events.
+## 📄 Description
+
+A Java-based console application that helps groups track shared expenses and simplify settlements. It ensures fair splits of bills and minimizes the number of transactions between users using Greedy and Graph-based debt simplification algorithms.
+
+This tool is ideal for roommates, friends on trips, or any group looking to manage shared finances efficiently.
+
+---
+
+##  Features
+
+- Add users with unique IDs and names
+- Record expenses with a payer and participants
+- Display net balances of all users
+-  Simplify debts using:
+- Greedy Approach
+    - Graph-based Min Cash Flow Algorithm
+    -  Input validation and user-friendly prompts
+
+---
+
+##  Screenshots 
+
+### Menu Screen
+![Menu](main.png)
+
+### Output Example
+![Output 1](output1.png)
+![Output 2](output2.png)
+
+
+
+
+
+
